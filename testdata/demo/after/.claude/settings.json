@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": ["Read"]
+  },
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo demo fixture"
+          }
+        ]
+      }
+    ]
+  }
+}
